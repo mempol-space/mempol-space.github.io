@@ -1,0 +1,174 @@
+{
+  "settings": {
+    "name": "mempol-space",
+    "currentPage": "index.html",
+    "theme": {
+      "name": "startm5",
+      "title": "StartM5",
+      "titlePreset": "StartM5",
+      "styling": {
+        "primaryColor": "#9fe870",
+        "secondaryColor": "#ffd7ef",
+        "successColor": "#3a341c",
+        "infoColor": "#320707",
+        "warningColor": "#a0e2e1",
+        "dangerColor": "#ffea64",
+        "mainFont": "Inter Tight",
+        "display1Font": "Inter Tight",
+        "display1Size": 5,
+        "display2Font": "Inter Tight",
+        "display2Size": 4,
+        "display5Font": "Inter Tight",
+        "display5Size": 2,
+        "display7Font": "Inter Tight",
+        "display7Size": 1.4,
+        "display4Font": "Inter Tight",
+        "display4Size": 1.4,
+        "isRoundedImages": true,
+        "isRoundedButtons": true,
+        "isLargeButtons": true,
+        "isGhostButtonBorder": true,
+        "underlinedLinks": false,
+        "isAnimatedOnScroll": false,
+        "isScrollToTopButton": false
+      }
+    },
+    "path": "@PROJECT_PATH@",
+    "versionFirst": "6.1.12",
+    "siteFonts": [
+      {
+        "css": "'Inter Tight', sans-serif",
+        "name": "Inter Tight",
+        "url": "https://fonts.googleapis.com/css?family=Inter+Tight:100,200,300,400,500,600,700,800,900,100i,200i,300i,400i,500i,600i,700i,800i,900i"
+      }
+    ],
+    "uniqCompNum": 3,
+    "versionPublish": "6.1.12",
+    "imageResize": true,
+    "favicon": "@PROJECT_PATH@/assets/images/mempool20favicon-32x32.png",
+    "robotsSwitcher": true,
+    "robotsText": "User-agent: *\nDisallow: /cgi-bin\nSitemap: https://mempol-space.github.io/sitemap.xml/",
+    "sitemapSwitcher": true,
+    "siteUrl": "https://mempol-space.github.io/",
+    "sitemapSwitcherAuto": "on",
+    "mbrsiteDomain": "owg29ryan8",
+    "usedWebp": false,
+    "cookiesAlert": false,
+    "gdpr": false
+  },
+  "pages": {
+    "index.html": {
+      "settings": {
+        "main": true,
+        "title": "Mempool Space | Bitcoin Explorer",
+        "meta_descr": "Mempool is, How it Works in Blockchain Networks Like Bitcoin and Ethereum, and Why it affects Transaction Speed, Fees, and Network Congestion.",
+        "header_custom": "",
+        "footer_custom": "",
+        "html_before": ""
+      },
+      "components": [
+        {
+          "alias": false,
+          "_styles": {
+            "background-color": "@bgColor",
+            "padding-top": "(@paddingTop * 15px)",
+            "padding-bottom": "(@paddingBottom * 15px)",
+            "img": {
+              "object-fit": "contain",
+              "border-radius": "0 !important"
+            }
+          },
+          "_name": "image04",
+          "_sourceTheme": "startm5",
+          "_customHTML": "<section data-bs-version=\"5.1\" class=\"image03\" group=\"Image & Video\">\n    <mbr-parameters>\n        <header>Size</header>\n        <input type=\"range\" inline title=\"Top\" name=\"paddingTop\" min=\"0\" max=\"10\" value=\"0\" step=\"1\">\n        <input type=\"range\" inline title=\"Bottom\" name=\"paddingBottom\" min=\"0\" max=\"10\" value=\"0\" step=\"1\">\n        <header>Show/Hide</header>\n        <input type=\"checkbox\" title=\"Caption\" name=\"showText\">\n        <header>Background</header>\n        <input type=\"color\" title=\"Color\" name=\"bgColor\" value=\"#ffffff\">\n    </mbr-parameters>\n\n    <div class=\"image-block m-auto\">\n        <a href=\"https://mempool.space/\"><img src=\"@PROJECT_PATH@/assets/images/mempool20p.1-1366x1486.png\" alt=\"mempool\"></a>\n        <div mbr-if=\"showText\">\n            <p class=\"mbr-text mt-4 pb-4 align-center mbr-fonts-style\" mbr-theme-style=\"display-7\" data-app-selector=\".mbr-text\">\n                Unlock your true path!\n            </p>\n        </div>\n    </div>\n</section>",
+          "_cid": "vm3hHq8ZPT",
+          "_protectedParams": [],
+          "_global": false,
+          "_once": false,
+          "_params": {},
+          "_anchor": "image04-0"
+        },
+        {
+          "alias": false,
+          "_styles": {
+            "background-color": "@bgColor",
+            "padding-top": "(@paddingTop * 15px)",
+            "padding-bottom": "(@paddingBottom * 15px)",
+            "img": {
+              "object-fit": "contain",
+              "border-radius": "0 !important"
+            }
+          },
+          "_name": "image04",
+          "_sourceTheme": "startm5",
+          "_customHTML": "<section data-bs-version=\"5.1\" class=\"image03\" group=\"Image & Video\">\n    <mbr-parameters>\n        <header>Size</header>\n        <input type=\"range\" inline title=\"Top\" name=\"paddingTop\" min=\"0\" max=\"10\" value=\"0\" step=\"1\">\n        <input type=\"range\" inline title=\"Bottom\" name=\"paddingBottom\" min=\"0\" max=\"10\" value=\"0\" step=\"1\">\n        <header>Show/Hide</header>\n        <input type=\"checkbox\" title=\"Caption\" name=\"showText\">\n        <header>Background</header>\n        <input type=\"color\" title=\"Color\" name=\"bgColor\" value=\"#ffffff\">\n    </mbr-parameters>\n\n    <div class=\"image-block m-auto\">\n        <a href=\"https://mempool.space/\"><img src=\"@PROJECT_PATH@/assets/images/mempool20p.2-1366x1005.png\" alt=\"mempool\"></a>\n        <div mbr-if=\"showText\">\n            <p class=\"mbr-text mt-4 pb-4 align-center mbr-fonts-style\" mbr-theme-style=\"display-7\" data-app-selector=\".mbr-text\">\n                Unlock your true path!\n            </p>\n        </div>\n    </div>\n</section>",
+          "_cid": "vm3hHEmF7S",
+          "_protectedParams": [],
+          "_global": false,
+          "_once": false,
+          "_params": {},
+          "_anchor": "image04-1"
+        },
+        {
+          "alias": false,
+          "_styles": {
+            "& when not (@fullScreen)": {
+              "padding-top": "(@paddingTop * 1rem)",
+              "padding-bottom": "(@paddingBottom * 1rem)"
+            },
+            "& when (@bg-type = \"color\")": {
+              "background-color": "@bg-value"
+            },
+            "& when (@bg-type = \"image\")": {
+              "background-image": "url(@bg-value)"
+            },
+            ".mbr-fallback-image.disabled": {
+              "display": "none"
+            },
+            ".mbr-fallback-image": {
+              "display": "block",
+              "background-size": "cover",
+              "background-position": "center center",
+              "width": "100%",
+              "height": "100%",
+              "position": "absolute",
+              "top": "0",
+              "& when (@bg-type = 'video')": {
+                "background-image": "url(@fallBackImage)"
+              }
+            },
+            ".card-wrapper": {
+              "background": "@wrapBgColor",
+              "@media (max-width: 767px)": {
+                "padding": "2rem 1.5rem"
+              },
+              "@media (min-width: 768px) and (max-width: 991px)": {
+                "padding": "2.25rem"
+              },
+              "@media (min-width: 992px)": {
+                "padding": "4rem"
+              }
+            },
+            ".mbr-text, .mbr-section-btn": {
+              "color": "#000000",
+              "text-align": "left"
+            },
+            ".card-title, .card-box": {
+              "text-align": "left",
+              "color": "#000000"
+            }
+          },
+          "_name": "article07",
+          "_sourceTheme": "startm5",
+          "_customHTML": "<section data-bs-version=\"5.1\" class=\"article07\" group=\"Article\" data-bg-video=\"{{bg.type == 'video' && bg.value.url}}\" mbr-class=\"{\n    'mbr-fullscreen': fullScreen,\n    'mbr-parallax-background': bg.parallax}\">\n  <mbr-parameters>\n    <header>Size</header>\n    <input type=\"checkbox\" title=\"Full Screen\" name=\"fullScreen\" checked>\n    <input type=\"checkbox\" title=\"Full Width\" name=\"fullWidth\" checked>\n    <input type=\"range\" inline title=\"Top\" name=\"paddingTop\" min=\"0\" max=\"10\" step=\"1\" value=\"5\">\n    <input type=\"range\" inline title=\"Bottom\" name=\"paddingBottom\" min=\"0\" max=\"10\" step=\"1\" value=\"5\">\n    <input type=\"range\" inline title=\"Content Width\" name=\"contentWidth\" min=\"8\" max=\"12\" step=\"1\" value=\"10\">\n    <header>Show/Hide</header>\n    <input type=\"checkbox\" title=\"Title\" name=\"showTitle\" checked>\n    <input type=\"checkbox\" title=\"Subtitle\" name=\"showSubtitle\" checked>\n    <input type=\"checkbox\" title=\"Text\" name=\"showText\" checked>\n    <input type=\"checkbox\" title=\"Buttons\" name=\"showButtons\">\n    <input type=\"color\" title=\"Wrap Bg\" name=\"wrapBgColor\" value=\"#ffffff\">\n    <header>Background</header>\n    <fieldset type=\"background\" name=\"bg\" parallax>\n      <input type=\"image\" title=\"Image\" value=\"../_images/background1.jpg\" parallax>\n      <input type=\"color\" title=\"Color\" value=\"#edefeb\" selected>\n      <input type=\"video\" title=\"Video\" value=\"https://vimeo.com/428046504\">\n    </fieldset>\n    <header condition=\"bg.type === 'video'\">Fallback Image</header>\n    <input type=\"image\" title=\"Fallback Image\" value=\"../_images/background1.jpg\" name=\"fallBackImage\" condition=\"bg.type === 'video'\">\n    <input type=\"checkbox\" title=\"Overlay\" name=\"overlay\" condition=\"bg.type !== 'color'\" checked>\n    <input type=\"color\" title=\"Overlay Color\" name=\"overlayColor\" value=\"#ffffff\" condition=\"overlay && bg.type !== 'color'\">\n    <input type=\"range\" inline title=\"Opacity\" name=\"overlayOpacity\" min=\"0\" max=\"1\" step=\"0.1\" value=\"0.3\" condition=\"overlay && bg.type !== 'color'\">\n  </mbr-parameters>\n\n  <div class=\"mbr-fallback-image disabled\" mbr-if=\"bg.type == 'video'\"></div>\n  <div class=\"mbr-overlay\" mbr-if=\"overlay && bg.type!== 'color'\" mbr-style=\"{'opacity': overlayOpacity, 'background-color': overlayColor}\"></div>\n  <div mbr-class=\"{'container': !fullWidth, 'container-fluid': fullWidth}\">\n    <div class=\"row justify-content-center\">\n      <div class=\"card col-md-12 col-lg-{{contentWidth}}\">\n        <div class=\"card-wrapper\">\n          <h3 class=\"card-title mbr-fonts-style mbr-white mt-3 mb-4\" mbr-theme-style=\"display-2\" mbr-if=\"showTitle\" data-app-selector=\".card-title, .card-box\">\n            <b><a href=\"https://mempool.space/\" class=\"text-primary\">Mempool</a> Space | Bitcoin Explorer</b></h3>\n          <div class=\"row card-box align-left\">\n            <div class=\"item features-without-image col-12\">\n              <div class=\"item-wrapper\">\n                <h4 class=\"mbr-section-subtitle mbr-fonts-style mb-3\" mbr-if=\"showSubtitle\" data-app-selector=\".mbr-section-subtitle\" mbr-theme-style=\"display-5\"><b><a href=\"https://mempool.space/\" class=\"text-primary\">Mempool</a>: The Waiting Room of Blockchain Transactions</b></h4>\n                <p class=\"mbr-text mbr-fonts-style\" mbr-theme-style=\"display-7\" mbr-if=\"showText\" data-app-selector=\".mbr-text, .mbr-section-btn\"><b>Introduction ://</b><br>Blockchain technology has transformed the way digital transactions are processed and verified. While most users focus on wallets, cryptocurrencies, and mining, an important component often operates behind the scenes: the <a href=\"https://mempool.space/\" class=\"text-primary\">Mempool</a>. Short for \"memory pool,\" the <b>Mempool </b>serves as a temporary storage area for transactions that have been initiated but not yet confirmed on the blockchain.<br><br>Understanding how the Mempool works is essential for anyone interested in cryptocurrencies, blockchain development, or transaction optimization.<br><br><b>What Is a Mempool?</b><br>A <a href=\"https://mempool.space/\" class=\"text-primary\">Mempool </a>is a collection of valid but unconfirmed transactions maintained by blockchain nodes. When a user broadcasts a transaction to the network, it is first received and verified by nodes. If the transaction meets the network's requirements, it is placed in the Mempool until a miner or validator includes it in a block.<br><br>In simple terms, the <a href=\"https://mempool.space/\" class=\"text-primary\">Mempool </a>functions like a waiting room where transactions stand in line before being permanently recorded on the blockchain.<br><br><b>How Transactions Enter the Mempool</b><br>The transaction lifecycle generally follows these steps:<br><b>1.</b>&nbsp; &nbsp;A user creates and signs a transaction.<br><b>2.</b>&nbsp; The transaction is broadcast to the blockchain network.<br><b>3.</b>&nbsp; Nodes verify the transaction's validity.<br><b>4.</b>&nbsp; The transaction enters the Mempool.<br><b>5.</b>&nbsp; Miners or validators select transactions from the Mempool.<br><b>6.</b>&nbsp; The transaction is included in a block and confirmed.<br>Once confirmed, the transaction is removed from the Mempool.<br><br><b>Why the Mempool Matters //</b><br>The Mempool plays several critical roles in blockchain networks:<br><b>Transaction Prioritization //<br></b>Most blockchain networks prioritize transactions based on fees. Transactions offering higher fees are generally selected first because miners or validators earn these fees as rewards.<br><b>Network Congestion Indicator //</b><br>A crowded <a href=\"https://mempool.space/\" class=\"text-primary\">Mempool </a>often signals heavy network activity. During periods of high demand, users may experience:<br><b>.&nbsp; </b>Longer confirmation times<br><b>.&nbsp; </b>Increased transaction fees<br><b>.&nbsp; </b>Delayed processing<br>Monitoring Mempool size helps users understand current network conditions.<br><br><b>Fee Discovery Mechanism //</b><br>The mempool helps establish a market for transaction fees. Users can estimate the fee needed for fast confirmation by observing the fees attached to pending transactions.<br><b>Mempool in Bitcoin //</b><br>Bitcoin's <a href=\"https://mempool.space/\" class=\"text-primary\">Mempool </a>is perhaps the most widely discussed example. Each Bitcoin node maintains its own version of the Mempool, although they are usually very similar across the network.<br><br>Because Bitcoin blocks have limited space, only a certain number of transactions can be processed approximately every ten minutes. When transaction demand exceeds available block space, the <b>Mempool grows</b>, leading to higher fees and increased competition for inclusion in upcoming blocks.<br><br><b>Mempool in Ethereum //</b><br>Ethereum also uses a <a href=\"https://mempool.space/\" class=\"text-primary\">Mempool</a>, often called the \"transaction pool.\" However, Ethereum transactions may involve smart contracts, making transaction selection more complex.<br><br>Users specify gas fees, and validators typically prioritize transactions offering higher rewards. During periods of intense network activity, such as NFT launches or decentralized finance (<b>DeFi</b>) events, Ethereum's Mempool can become highly congested.<br><br><b>Mempool Congestion //</b><br><a href=\"https://mempool.space/\" class=\"text-primary\">Mempool </a>congestion occurs when transactions arrive faster than the network can process them. Common causes include:<br><b>.&nbsp; </b>Market volatility<br><b>.&nbsp; </b>Popular token launches<br><b>.&nbsp; </b>NFT minting events<br><b>.&nbsp; </b>High-frequency trading activity<br><b>.&nbsp; </b>Large-scale blockchain applications<br>When congestion occurs, users often increase transaction fees to gain priority, creating fee spikes across the network.<br><br><b>Mempool Monitoring Tools //</b><br>Several blockchain explorers and analytics platforms provide real-time mempool data. These tools allow users to:<br><b>:&gt;</b>&nbsp; Track pending transactions<br><b>:&gt;</b>&nbsp; Estimate optimal transaction fees<br><b>:&gt;</b>&nbsp; Analyze network congestion<br><b>:&gt;</b>&nbsp; Monitor block space demand<br>Developers and traders frequently use Mempool analytics to improve transaction timing and cost efficiency.<br><br><b>Security and Privacy Considerations //</b><br>Because Mempools are publicly visible on many blockchains, pending transactions can be observed before confirmation. This transparency introduces challenges such as:<br><b>Front-Running //</b><br>Attackers may observe a profitable transaction and submit a competing transaction with a higher fee to be processed first.<br><b>Maximal Extractable Value (MEV) //</b><br>Validators or sophisticated traders may reorder, insert, or censor transactions to maximize profits, particularly in decentralized finance ecosystems.<br>Researchers and developers continue exploring solutions to reduce these risks while preserving transparency.<br><br><b>Future of Mempools&nbsp; //</b><br>As blockchain adoption grows, <a href=\"https://mempool.space/\" class=\"text-primary\">Mempool </a>design continues to evolve. Innovations such as Layer 2 scaling solutions, rollups, Sharding, and improved fee mechanisms aim to reduce congestion and enhance transaction efficiency.<br><br>Future blockchain networks may implement more advanced transaction management systems that improve scalability while maintaining decentralization and security.<br><br><b>Conclusion ://</b><br>The <a href=\"https://mempool.space/\" class=\"text-primary\">Mempool </a>is a fundamental component of blockchain infrastructure, acting as the bridge between transaction creation and confirmation. It influences transaction speed, fee levels, and overall network performance. Whether you are a cryptocurrency user, investor, developer, or researcher, understanding the <a href=\"https://mempool.space/\" class=\"text-primary\">Mempool </a>provides valuable insight into how blockchain networks operate and manage transaction flow.<br><br>As blockchain ecosystems continue to expand, the <b>Mempool </b>will remain a critical area of innovation and optimization in the pursuit of faster, cheaper, and more efficient digital transactions.</p>\n              </div>\n            </div>\n            \n            \n            \n          </div>\n          <div mbr-buttons mbr-theme-style=\"display-7\" class=\"mbr-section-btn\" mbr-if=\"showButtons\" data-toolbar=\"-mbrBtnMove\">\n            <a class=\"btn btn-primary\" href=\"https://mobiri.se\" data-app-placeholder=\"Type Text\">Start Now</a>\n          </div>\n        </div>\n      </div>\n    </div>\n  </div>\n</section>",
+          "_cid": "vm3hIxFxPL",
+          "_anchor": "article07-2",
+          "_protectedParams": [],
+          "_global": false,
+          "_once": false,
+          "_params": {}
+        }
+      ]
+    }
+  }
+}
